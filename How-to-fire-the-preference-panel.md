@@ -1,5 +1,3 @@
-## How to fire the preference panel
-
 Create a button with the attribute `data-jgc-preferences` at the desired location and...that's it! 😄
 
 ```html
