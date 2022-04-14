@@ -2,7 +2,7 @@ First of all, thank you for your help, I really need it!
 To submit a new translation:
 
 1. Fork the repository
-2. Open the source file with your code editor and find the translations (object `this.locales`)
+2. Open the src/locales.js file with your code editor and find the translation
 3. Please translate all the values (that are all mandatory), then commit and push your changes to your repo.
 4. Open a pull request 🎉
 
