@@ -1,5 +1,5 @@
 First of all, thank you for your help, I really need it!
-To submit a new translation:
+To submit a new translation (or to update an old one):
 
 1. Fork the repository
 2. Open the src/locales.js file with your code editor and find the translation
